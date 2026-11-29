@@ -1993,6 +1993,12 @@
       "minC": 4.7,
       "source": "archive",
       "recordedAt": "2026-11-28T15:31:03.041Z"
+    },
+    "2026-11-28": {
+      "maxC": 8.8,
+      "minC": 4.9,
+      "source": "archive",
+      "recordedAt": "2026-11-29T15:33:31.996Z"
     }
   }
 }
