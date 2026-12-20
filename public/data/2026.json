@@ -2119,6 +2119,12 @@
       "minC": 7.1,
       "source": "archive",
       "recordedAt": "2026-12-19T12:06:57.349Z"
+    },
+    "2026-12-19": {
+      "maxC": 8.5,
+      "minC": 4,
+      "source": "archive",
+      "recordedAt": "2026-12-20T12:16:22.782Z"
     }
   }
 }
